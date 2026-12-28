@@ -20,9 +20,6 @@ services:
       - "8421:8421"
     volumes:
       - data:/data
-    environment:
-      # The https address that phones open, if you have one, such as https://pipkin.example.com
-      PIPKIN_ADDRESS: ""
     read_only: true
     cap_drop:
       - ALL
@@ -33,7 +30,7 @@ volumes:
   data:
 ```
 
-The log then shows your **pairing key**. Keep it to yourself: anyone who has it and can reach the server can control Pipkin.
+The log then shows your **pairing key**. That's all Dockge needs. Keep the key to yourself: anyone who has it and can reach the server can control Pipkin.
 
 Without Dockge, save it as `compose.yaml`, run `docker compose up -d`, and read the key with `docker logs pipkin-web`.
 
@@ -52,7 +49,7 @@ At home it works right away. Don't open port 8421 to the internet as it is. Pick
 - **Tailscale.** Install it on the server and on your phone, then run `tailscale serve --bg 8421` on the server. It shows an https address that only your own devices can open. If you already use `tailscale serve` for something else, add `--https=8443` so both keep working.
 - **A reverse proxy you already have**, such as Caddy, Nginx Proxy Manager or Traefik. Point a name with https at port 8421.
 
-Put the https address after `PIPKIN_ADDRESS` in Dockge, inside the quotes, and deploy again. Then make a new code in Pipkin and pair the phone once more, because a phone is paired with one address.
+Then open the https address on your phone, press **Show a code** in Pipkin and type that code. From then on, new codes lead to that address by themselves. There's nothing to change in Dockge.
 
 Alerts are under **Settings** on the phone: when Pipkin stops by itself, and when you get a new drop. **On an iPhone or iPad**, first open the page in Safari, press **Share**, then **Add to Home Screen**, and open it from there.
 
