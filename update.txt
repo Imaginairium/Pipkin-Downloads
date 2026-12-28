@@ -1,4 +1,8 @@
-version=0.8.0
-file=Pipkin_Setup_v0.8.0.exe
-sha256=d8988b0677b70716cf5439d8a45f241e3fdc62199330f0649a868de3c29d6b55
-New under Limits: Buy more potions. When the last potion is gone, Pipkin sets a marker, fills all your potions at Hilda Brewer with gold, and teleports back to farm on. It's off until you switch it on
+version=0.9.0
+file=Pipkin_Setup_v0.9.0.exe
+sha256=d5258350b556e8aa48e0496b57d8b365848f8a46428982c8e364a6bed9b3f7dd
+Training mode: keeps a picture of your drops after each battle, so you can check what was read, fix it and send it
+Drops are checked against the wiki's Monkey Spider list and about 15,800 item names
+Sending is off, by hand, or on a timer you set
+The pin now keeps the whole window on top. The mini view has its own button, and shows over the game while the window is away
+Raging Bull counts as an AoE, and Bunyip's Rage is a Storm spell
