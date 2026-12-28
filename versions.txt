@@ -1,3 +1,13 @@
+# 0.16.0|2026-12-28
+New way to find battles, Hold a spot (preview): the wizard walks forward for monsters, then back to where it stood
+If it drifts from its spot, it teleports to a marker there, and it stops walking when it can't recognise the place
+One marker is enough: Pipkin remembers where it set the last one, even after you quit, and doesn't pay for the same place twice
+Collect wisps (preview), under Limits and off until you switch it on: when health or mana is low, it walks to wisps away from monsters, then back
+The phone page can end farming and turn the PC off, once you allow it under Settings > Phone (needs web app 1.8.0)
+Clearer pages: simpler wording, settings that are easier to find, and any number you like for "Stop when I have enough"
+"Clear all stats" now also resets your battles, time and casts
+Both previews have only been tried on a practice game, so watch the first minutes
+
 # 0.15.2|2026-12-28
 Pipkin notices an enemy that's still joining the battle, and no longer counts it as hit or killed
 When you wouldn't have pips for a second attack, it waits a round so one spell hits them all
