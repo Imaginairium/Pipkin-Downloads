@@ -1,9 +1,9 @@
-version=0.3.1
-file=Pipkin_Setup_v0.3.1.exe
-sha256=fbc05fbb86809fa8cfc11a48fdf92143acbca9f1c5ac92b3786a677661d7d023
-Moves once after a battle and then stays put
-Picking spells from a list works again
-Sends cards only when you say so, or once a day if you like. You choose what goes along
-Drinks a potion when health is low too
-Remembers Fastest or My order for each school
-Lighter on your PC, keeps it awake while farming, and carries on by itself after a hiccup
+version=0.4.0
+file=Pipkin_Setup_v0.4.0.exe
+sha256=04c8561c68a70dfecf8dc46399496d5fcbe85592f5cdada8ecf40b84688c312c
+Pin: a small Pipkin that stays on top of the game while it farms
+Live health and mana
+A tray button, and you choose what minimise and close do
+Animations, which you can switch off
+Clearer wording, matched to how the game works
+Stops and tells you when you were defeated
