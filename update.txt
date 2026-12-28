@@ -1,5 +1,7 @@
-version=0.12.0
-file=Pipkin_Setup_v0.12.0.exe
-sha256=e39140b239f9ccba0be32d23e551a4d1e318bbc0655b14ab931ce94b197b74c2
-Reads the enemy's name in battle, so you don't have to say which monster you're farming. A name counts once it came up in two battles
-If you typed a monster under Training, that one still counts. Empty it to go by what Pipkin reads
+version=0.13.0
+file=Pipkin_Setup_v0.13.0.exe
+sha256=776de31a1042b2889e6b9de2e56306e64c7cc998416513b321d8eae4dd14e9ea
+Stats for each monster say how many battles one attack won, how long the others took, and how often an attack fizzled
+The history says when an attack fizzled
+Training mode only keeps the pictures it isn't sure about, so there's much less for you to check. You can switch that off
+Pieces of words behind VICTORY or the XP no longer show up as drops

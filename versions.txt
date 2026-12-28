@@ -1,3 +1,9 @@
+# 0.13.0|2026-12-28
+Stats for each monster say how many battles one attack won, how long the others took, and how often an attack fizzled
+The history says when an attack fizzled
+Training mode only keeps the pictures it isn't sure about, so there's much less for you to check. You can switch that off
+Pieces of words behind VICTORY or the XP no longer show up as drops
+
 # 0.12.0|2026-12-28
 Reads the enemy's name in battle, so you don't have to say which monster you're farming. A name counts once it came up in two battles
 If you typed a monster under Training, that one still counts. Empty it to go by what Pipkin reads
