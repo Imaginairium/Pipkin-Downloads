@@ -1,7 +1,5 @@
-version=0.5.0
-file=Pipkin_Setup_v0.5.0.exe
-sha256=9b03b385e4e0e382f7d101a68ed53818b685a22f6c4ea4f02514c94accf3e9e9
-New Stats page: your drops, gold, battles per hour and past runs. Pipkin reads the yellow text after each battle
-Minimise now goes to the taskbar, and the tray button hides Pipkin by the clock. You can change that in Settings
-The Farm page and the small window show your gold and last drop
-You can stop after the battle that is going on
+version=0.6.0
+file=Pipkin_Setup_v0.6.0.exe
+sha256=9361a2b70ca89b93c7f32e6c7eee9b22ac1ae39ff8d5b0a8962b867563cbf13a
+Watch and control Pipkin from your phone, through your own small server. Set it up under Settings, Phone
+The last battle's drops now count for the run they belong to
