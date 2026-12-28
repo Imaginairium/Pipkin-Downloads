@@ -1,9 +1,5 @@
-version=0.4.0
-file=Pipkin_Setup_v0.4.0.exe
-sha256=04c8561c68a70dfecf8dc46399496d5fcbe85592f5cdada8ecf40b84688c312c
-Pin: a small Pipkin that stays on top of the game while it farms
-Live health and mana
-A tray button, and you choose what minimise and close do
-Animations, which you can switch off
-Clearer wording, matched to how the game works
-Stops and tells you when you were defeated
+version=0.4.1
+file=Pipkin_Setup_v0.4.1.exe
+sha256=a1ece485354d709f69600295cda5765c4edbc314a2daf32df56b49cbe9f48670
+A card you already have is no longer added again as a new one
+Copies already in your list are joined into one, and keep the first one's place and settings
