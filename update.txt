@@ -1,4 +1,4 @@
-version=0.7.2
-file=Pipkin_Setup_v0.7.2.exe
-sha256=5d9ef681bda8ab4211c11a990c8662160e58bd3c6b85f7b503ba096d22443653
-The Wizard page's stats now show in the web app too, with a button to read them again from your phone
+version=0.8.0
+file=Pipkin_Setup_v0.8.0.exe
+sha256=d8988b0677b70716cf5439d8a45f241e3fdc62199330f0649a868de3c29d6b55
+New under Limits: Buy more potions. When the last potion is gone, Pipkin sets a marker, fills all your potions at Hilda Brewer with gold, and teleports back to farm on. It's off until you switch it on
