@@ -1,8 +1,6 @@
-version=0.9.0
-file=Pipkin_Setup_v0.9.0.exe
-sha256=d5258350b556e8aa48e0496b57d8b365848f8a46428982c8e364a6bed9b3f7dd
-Training mode: keeps a picture of your drops after each battle, so you can check what was read, fix it and send it
-Drops are checked against the wiki's Monkey Spider list and about 15,800 item names
-Sending is off, by hand, or on a timer you set
-The pin now keeps the whole window on top. The mini view has its own button, and shows over the game while the window is away
-Raging Bull counts as an AoE, and Bunyip's Rage is a Storm spell
+version=0.10.0
+file=Pipkin_Setup_v0.10.0.exe
+sha256=01b6e35367e8950cdf2ec1e36af1f697a9db02808bcc681aa5c5a25f6f9fa577
+Works out which spell ends the battle soonest, from the enemies' health, the damage on your cards and your wizard's stats. It learns from what your hits really do
+With Fastest on, it leaves out the enchantment when the plain spell surely kills, and a blade when it would only cost time
+Read your character page once on the Wizard page to switch this on. When a number isn't clear, it goes by the usual order

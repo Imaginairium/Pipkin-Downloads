@@ -5,7 +5,7 @@ Farms Wizard101 battles by itself on Windows 10 and 11. It joins the battle, enc
 
 ![The Farm page](pictures/farm.png)
 
-- Knows the cards of every school. The fastest spells go first, or you set the order.
+- Knows the cards of every school, and works out which spell ends the battle soonest. Or you set the order.
 - Each school keeps its own spells, and Pipkin switches when you change wizard.
 - Drinks a potion when mana runs low, and stops after as many battles or minutes as you like.
 - Can buy more potions by itself when you run out (off until you switch it on).
