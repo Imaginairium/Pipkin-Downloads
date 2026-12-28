@@ -9,9 +9,12 @@ Farms Wizard101 battles by itself on Windows 10 and 11. It joins the battle, enc
 - Each school keeps its own spells, and Pipkin switches when you change wizard.
 - Drinks a potion when mana runs low, and stops after as many battles or minutes as you like.
 - Pin a small Pipkin on top of the game to watch it work, or send it to the tray.
+- Reads your drops and gold after each battle, and keeps statistics for every run.
 - Shows your health and mana live, and updates itself.
 
 ![The Spells page](pictures/spells.png)
+
+![The Stats page](pictures/stats.png)
 
 <img src="pictures/pinned.png" width="252" alt="The small Pipkin that stays on top of the game">
 

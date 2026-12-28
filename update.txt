@@ -1,5 +1,7 @@
-version=0.4.1
-file=Pipkin_Setup_v0.4.1.exe
-sha256=a1ece485354d709f69600295cda5765c4edbc314a2daf32df56b49cbe9f48670
-A card you already have is no longer added again as a new one
-Copies already in your list are joined into one, and keep the first one's place and settings
+version=0.5.0
+file=Pipkin_Setup_v0.5.0.exe
+sha256=9b03b385e4e0e382f7d101a68ed53818b685a22f6c4ea4f02514c94accf3e9e9
+New Stats page: your drops, gold, battles per hour and past runs. Pipkin reads the yellow text after each battle
+Minimise now goes to the taskbar, and the tray button hides Pipkin by the clock. You can change that in Settings
+The Farm page and the small window show your gold and last drop
+You can stop after the battle that is going on
