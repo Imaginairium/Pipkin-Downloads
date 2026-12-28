@@ -1,3 +1,9 @@
+# 0.15.0|2026-12-28
+Pipkin notices when you're stunned and lose a round, and tells it apart from a fizzle
+It sees criticals for each enemy, so also when one gets a critical and the other doesn't
+Criticals, stuns and fizzles are in the history, on the Farm page and in the stats for each monster
+The kill calculation counts every enemy's critical by itself
+
 # 0.14.0|2026-12-28
 Preview: farming spots. Record the way from your Home to a spot once, and Pipkin goes Home and walks it by itself when a run starts. Find it under Battles
 Going home notices sooner when the Home button does nothing, tries the Home key then, and writes each step in the log
