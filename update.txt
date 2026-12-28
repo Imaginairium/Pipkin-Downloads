@@ -1,6 +1,15 @@
-version=0.10.0
-file=Pipkin_Setup_v0.10.0.exe
-sha256=01b6e35367e8950cdf2ec1e36af1f697a9db02808bcc681aa5c5a25f6f9fa577
-Works out which spell ends the battle soonest, from the enemies' health, the damage on your cards and your wizard's stats. It learns from what your hits really do
-With Fastest on, it leaves out the enchantment when the plain spell surely kills, and a blade when it would only cost time
-Read your character page once on the Wizard page to switch this on. When a number isn't clear, it goes by the usual order
+version=0.11.0
+file=Pipkin_Setup_v0.11.0.exe
+sha256=50e9f8852b20e451b99c23748c783c8c84b84e3fefe3a17a6494f300217ef61c
+The GitHub page is now inside Pipkin: what every version brought, and links to the page, the installer and the phone guide
+Drops are read much better: gold amounts, jewels, treasure cards and long names, also on yellow ground
+Stats for each monster you farm: battles, gold, and how often it drops each thing
+Set a goal under Limits, such as 20 Mist Wood, and Pipkin stops when the run has it
+A chart of how fast your runs went, and times beside what just happened
+Training shows how many drop pictures are waiting for you to check
+New under Limits: Go home when a run ends. Pipkin sets a marker and goes home when you stop, and the next run starts by teleporting back
+In dark places, a card is no longer taken for a new one or missed
+An unknown card no longer stops it from working out which spell ends the battle
+With Buy more potions on, it no longer waits about 7 seconds after every battle
+The quick look at your character page takes what it can read, and says what it couldn't
+Rounded corners on Windows 11

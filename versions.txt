@@ -1,0 +1,83 @@
+# 0.11.0|2026-12-28
+The GitHub page is now inside Pipkin: what every version brought, and links to the page, the installer and the phone guide
+Drops are read much better: gold amounts, jewels, treasure cards and long names, also on yellow ground
+Stats for each monster you farm: battles, gold, and how often it drops each thing
+Set a goal under Limits, such as 20 Mist Wood, and Pipkin stops when the run has it
+A chart of how fast your runs went, and times beside what just happened
+Training shows how many drop pictures are waiting for you to check
+New under Limits: Go home when a run ends. Pipkin sets a marker and goes home when you stop, and the next run starts by teleporting back
+In dark places, a card is no longer taken for a new one or missed
+An unknown card no longer stops it from working out which spell ends the battle
+With Buy more potions on, it no longer waits about 7 seconds after every battle
+The quick look at your character page takes what it can read, and says what it couldn't
+Rounded corners on Windows 11
+
+# 0.10.0|2026-12-28
+Works out which spell ends the battle soonest, from the enemies' health, the damage on your cards and your wizard's stats. It learns from what your hits really do
+With Fastest on, it leaves out the enchantment when the plain spell surely kills, and a blade when it would only cost time
+Read your character page once on the Wizard page to switch this on. When a number isn't clear, it goes by the usual order
+
+# 0.9.0|2026-12-28
+Training mode: keeps a picture of your drops after each battle, so you can check what was read, fix it and send it
+Drops are checked against the wiki's Monkey Spider list and about 15,800 item names
+Sending is off, by hand, or on a timer you set
+The pin now keeps the whole window on top. The mini view has its own button, and shows over the game while the window is away
+Raging Bull counts as an AoE, and Bunyip's Rage is a Storm spell
+
+# 0.8.0|2026-12-28
+New under Limits: Buy more potions. When the last potion is gone, Pipkin sets a marker, fills all your potions at Hilda Brewer with gold, and teleports back to farm on. It's off until you switch it on
+
+# 0.7.2|2026-12-28
+The Wizard page's stats now show in the web app too, with a button to read them again from your phone
+
+# 0.7.1|2026-12-28
+A sharper look on every page
+New Wizard page: Pipkin reads your real max health and mana and your other stats from your character page (C)
+While farming it looks at that page every 15 minutes to keep health, mana and gold right, and tells you when your gold is full
+Potions now go by your real max health
+
+# 0.6.0|2026-12-28
+Watch and control Pipkin from your phone, through your own small server. Set it up under Settings, Phone
+The last battle's drops now count for the run they belong to
+
+# 0.5.0|2026-12-28
+New Stats page: your drops, gold, battles per hour and past runs. Pipkin reads the yellow text after each battle
+Minimise now goes to the taskbar, and the tray button hides Pipkin by the clock. You can change that in Settings
+The Farm page and the small window show your gold and last drop
+You can stop after the battle that is going on
+
+# 0.4.1|2026-12-28
+A card you already have is no longer added again as a new one
+Copies already in your list are joined into one, and keep the first one's place and settings
+
+# 0.4.0|2026-12-28
+Pin: a small Pipkin that stays on top of the game while it farms
+Live health and mana
+A tray button, and you choose what minimise and close do
+Animations, which you can switch off
+Clearer wording, matched to how the game works
+Stops and tells you when you were defeated
+
+# 0.3.1|2026-12-28
+Moves once after a battle and then stays put
+Picking spells from a list works again
+Sends cards only when you say so, or once a day if you like. You choose what goes along
+Drinks a potion when health is low too
+Remembers Fastest or My order for each school
+Lighter on your PC, keeps it awake while farming, and carries on by itself after a hiccup
+
+# 0.3.0|2026-12-28
+Knows which spells hit all enemies, and which of those ask you to pick one first
+Sharpened Blade goes on blades, Potent Trap on traps
+Death cards are no longer mistaken for ones you can't cast
+Every school keeps its own spells, and Auto switches when you change wizard
+Updates itself, and can send new cards to your GitHub
+
+# 0.2.0|2026-12-28
+Knows about 3,100 cards by name, school and type
+Fastest or My order, and enchanting for each spell
+Pick spells from a list, or draw a box around a card on your screen
+Drinks a potion when mana is low
+
+# 0.1.0|2026-12-28
+The first Pipkin: enchants, casts, picks an enemy, and steps to meet the next ones
