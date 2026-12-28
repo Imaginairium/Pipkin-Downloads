@@ -1,5 +1,7 @@
-version=0.6.0
-file=Pipkin_Setup_v0.6.0.exe
-sha256=9361a2b70ca89b93c7f32e6c7eee9b22ac1ae39ff8d5b0a8962b867563cbf13a
-Watch and control Pipkin from your phone, through your own small server. Set it up under Settings, Phone
-The last battle's drops now count for the run they belong to
+version=0.7.0
+file=Pipkin_Setup_v0.7.0.exe
+sha256=9f6e1e982c45ae4d83f2fc8df57275c587e9f2cf8a900ea2fa4a9996815b2fb4
+A sharper look on every page
+New Wizard page: Pipkin reads your real max health and mana and your other stats from your character page (C)
+While farming it looks at that page every 15 minutes to keep health, mana and gold right, and tells you when your gold is full
+Potions now go by your real max health
