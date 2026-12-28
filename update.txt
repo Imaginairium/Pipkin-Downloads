@@ -1,7 +1,4 @@
-version=0.13.0
-file=Pipkin_Setup_v0.13.0.exe
-sha256=776de31a1042b2889e6b9de2e56306e64c7cc998416513b321d8eae4dd14e9ea
-Stats for each monster say how many battles one attack won, how long the others took, and how often an attack fizzled
-The history says when an attack fizzled
-Training mode only keeps the pictures it isn't sure about, so there's much less for you to check. You can switch that off
-Pieces of words behind VICTORY or the XP no longer show up as drops
+version=0.13.1
+file=Pipkin_Setup_v0.13.1.exe
+sha256=7aa84307572fc883cb16f60540c3bcff96a6c91edc3bc89828632c75f37e7bcf
+The Farm page shows this run's drops while it farms, and how the last run went once it stops

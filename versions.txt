@@ -1,3 +1,6 @@
+# 0.13.1|2026-12-28
+The Farm page shows this run's drops while it farms, and how the last run went once it stops
+
 # 0.13.0|2026-12-28
 Stats for each monster say how many battles one attack won, how long the others took, and how often an attack fizzled
 The history says when an attack fizzled
