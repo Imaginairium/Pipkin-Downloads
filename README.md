@@ -11,6 +11,7 @@ Farms Wizard101 battles by itself on Windows 10 and 11. It joins the battle, enc
 - Pin a small Pipkin on top of the game to watch it work, or send it to the tray.
 - Reads your drops and gold after each battle, and keeps statistics for every run.
 - Shows your health and mana live, and updates itself.
+- Lets you watch and control it [from your phone](web/README.md), through your own small server (Pipkin 0.6 and newer).
 
 ![The Spells page](pictures/spells.png)
 
