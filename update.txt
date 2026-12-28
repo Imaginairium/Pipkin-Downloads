@@ -1,11 +1,10 @@
-version=0.16.0
-file=Pipkin_Setup_v0.16.0.exe
-sha256=d7818ed2038d675a69c263220c22cb5b63a9e79669a55bdf96b8577f385a6cc2
-New way to find battles, Hold a spot (preview): the wizard walks forward for monsters, then back to where it stood
-If it drifts from its spot, it teleports to a marker there, and it stops walking when it can't recognise the place
-One marker is enough: Pipkin remembers where it set the last one, even after you quit, and doesn't pay for the same place twice
-Collect wisps (preview), under Limits and off until you switch it on: when health or mana is low, it walks to wisps away from monsters, then back
-The phone page can end farming and turn the PC off, once you allow it under Settings > Phone (needs web app 1.8.0)
-Clearer pages: simpler wording, settings that are easier to find, and any number you like for "Stop when I have enough"
-"Clear all stats" now also resets your battles, time and casts
-Both previews have only been tried on a practice game, so watch the first minutes
+version=0.17.0
+file=Pipkin_Setup_v0.17.0.exe
+sha256=b5a71188bab00ee47e46ca6852b9c935bddc99f08b469586cea0ac1ba093526c
+Choose your own keys under Settings > Keys: the start and stop key, and every key Pipkin presses in Wizard101
+It warns you when the same key is used twice
+Buttons on the Farm page to buy potions or go home right now
+Farming spots can be in another world (preview): record the way to your World Gate once, and Pipkin picks the world on the Spiral Map
+Restart your PC from your phone (preview): Pipkin opens Wizard101, signs in, plays the wizard you chose and farms on. Set it up under Settings > Restarting (needs web app 1.9.0)
+Your password is only kept if you save it there, in Windows Credential Manager on your PC, and only typed into Wizard101's own launcher
+The previews haven't been tried with the real game yet, so be there the first time
