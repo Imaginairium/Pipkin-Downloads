@@ -7,9 +7,6 @@ services:
       - "8421:8421"
     volumes:
       - data:/data
-    environment:
-      # The https address that phones open, if you have one, such as https://pipkin.example.com
-      PIPKIN_ADDRESS: ""
     read_only: true
     cap_drop:
       - ALL
