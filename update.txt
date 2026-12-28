@@ -1,4 +1,12 @@
-version=0.15.1
-file=Pipkin_Setup_v0.15.1.exe
-sha256=a4941ca7f9573cb4e6718091255f85de9f87b8d920da68f4f1d17590cc642777
-The phone page can show criticals, stuns and fizzles, and pick a farming spot (needs web app 1.6.0)
+version=0.15.2
+file=Pipkin_Setup_v0.15.2.exe
+sha256=b67a26ab98a428c1ba0641cd4da19257683ee91be0f8a5a8c8f59c7f06b9ba46
+Pipkin notices an enemy that's still joining the battle, and no longer counts it as hit or killed
+When you wouldn't have pips for a second attack, it waits a round so one spell hits them all
+Potion trips: in the Crown Shop it looks again right before clicking the link to Aegon Statz, and clicks nothing if anything changed
+Farming spots: only clicks in windows that X opens, such as the Spiral Door's, are recorded and repeated
+Blades and traps get another go after a missed click, and still count after a fizzle or a stun
+A hand it can't read at first no longer costs a turn, and a card that stays picked up no longer holds up a run
+Stopping in the middle of a potion trip, or going home, no longer loses your marker
+The phone page can buy potions and go home (needs web app 1.7.0)
+Potion trips and going home haven't been tried in the real game yet, so watch the first ones
