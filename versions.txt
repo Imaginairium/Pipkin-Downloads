@@ -1,3 +1,7 @@
+# 0.14.0|2026-12-28
+Preview: farming spots. Record the way from your Home to a spot once, and Pipkin goes Home and walks it by itself when a run starts. Find it under Battles
+Going home notices sooner when the Home button does nothing, tries the Home key then, and writes each step in the log
+
 # 0.13.1|2026-12-28
 The Farm page shows this run's drops while it farms, and how the last run went once it stops
 

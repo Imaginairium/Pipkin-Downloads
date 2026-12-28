@@ -1,4 +1,5 @@
-version=0.13.1
-file=Pipkin_Setup_v0.13.1.exe
-sha256=7aa84307572fc883cb16f60540c3bcff96a6c91edc3bc89828632c75f37e7bcf
-The Farm page shows this run's drops while it farms, and how the last run went once it stops
+version=0.14.0
+file=Pipkin_Setup_v0.14.0.exe
+sha256=4b4726f9f33d4d26b99ea03a188706b616f020751fe9ffb3f444fcef1d20c174
+Preview: farming spots. Record the way from your Home to a spot once, and Pipkin goes Home and walks it by itself when a run starts. Find it under Battles
+Going home notices sooner when the Home button does nothing, tries the Home key then, and writes each step in the log
