@@ -1,8 +1,9 @@
-version=0.3.0
-file=Pipkin_Setup_v0.3.0.exe
-sha256=9ec0dbf90d9f54fc4af74aae35136012ec0fe01ee970b03ef90d260d77268567
-Knows which spells hit all enemies, and which of those ask you to pick one first
-Sharpened Blade goes on blades, Potent Trap on traps
-Death cards are no longer mistaken for ones you can't cast
-Every school keeps its own spells, and Auto switches when you change wizard
-Updates itself, and can send new cards to your GitHub
+version=0.3.1
+file=Pipkin_Setup_v0.3.1.exe
+sha256=fbc05fbb86809fa8cfc11a48fdf92143acbca9f1c5ac92b3786a677661d7d023
+Moves once after a battle and then stays put
+Picking spells from a list works again
+Sends cards only when you say so, or once a day if you like. You choose what goes along
+Drinks a potion when health is low too
+Remembers Fastest or My order for each school
+Lighter on your PC, keeps it awake while farming, and carries on by itself after a hiccup
