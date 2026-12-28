@@ -1,10 +1,10 @@
 # Pipkin on your phone
 
-Watch Pipkin farm on your PC and control it from any phone or browser: health and mana live, your drops and runs, start, stop, limits and a look at the game itself. It runs on your own server, there is no account, and only devices you pair can open it.
+Watch Pipkin farm on your PC and control it from any phone or browser: health and mana live, your wizard's stats, drops and runs, start, stop, limits and a look at the game itself. It runs on your own server, there is no account, and only devices you pair can open it.
 
-<p><img src="pictures/farm.png" width="250" alt="The Farm page on a phone, with health, mana and the Stop button"> <img src="pictures/drops.png" width="250" alt="Drops, with gold and drops an hour"> <img src="pictures/runs.png" width="250" alt="Battles a day and past runs"></p>
+<p><img src="pictures/farm.png" width="250" alt="The Farm page on a phone, with health, mana and the Stop button"> <img src="pictures/wizard.png" width="250" alt="The wizard's stats, with a school picked"> <img src="pictures/drops.png" width="250" alt="Drops, with gold and drops an hour"> <img src="pictures/runs.png" width="250" alt="Battles a day and past runs"></p>
 
-You need Pipkin 0.6 or newer, which has **Phone** under **Settings**.
+You need Pipkin 0.6 or newer, which has **Phone** under **Settings**. The **Wizard** page needs 0.7.2.
 
 ## 1. Start the server
 
@@ -51,7 +51,7 @@ At home it works right away. Don't open port 8421 to the internet as it is. Pick
 
 Then open the https address on your phone, press **Show a code** in Pipkin and type that code. From then on, new codes lead to that address by themselves. There's nothing to change in Dockge.
 
-Alerts are under **Settings** on the phone: when Pipkin stops by itself, and when you get a new drop. **On an iPhone or iPad**, first open the page in Safari, press **Share**, then **Add to Home Screen**, and open it from there.
+Alerts are under **Settings** on the phone: when Pipkin stops by itself, when you get a new drop, and when your gold is full. **On an iPhone or iPad**, first open the page in Safari, press **Share**, then **Add to Home Screen**, and open it from there.
 
 ## Good to know
 
