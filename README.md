@@ -10,6 +10,7 @@ Farms Wizard101 battles by itself on Windows 10 and 11. It joins the battle, enc
 - Drinks a potion when mana runs low, and stops after as many battles or minutes as you like.
 - Pin a small Pipkin on top of the game to watch it work, or send it to the tray.
 - Shows your health and mana live, and updates itself.
+- Lets you watch and control it [from your phone](web/README.md), through your own small server (Pipkin 0.6 and newer).
 
 ![The Spells page](pictures/spells.png)
 

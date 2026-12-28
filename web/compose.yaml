@@ -1,0 +1,20 @@
+services:
+  pipkin:
+    image: ghcr.io/imaginairium/pipkin-web:latest
+    container_name: pipkin-web
+    restart: unless-stopped
+    ports:
+      - "8421:8421"
+    volumes:
+      - data:/data
+    environment:
+      # The https address that phones open, if you have one, such as https://pipkin.example.com
+      PIPKIN_ADDRESS: ""
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  data:
