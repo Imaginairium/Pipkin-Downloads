@@ -1,0 +1,8 @@
+version=0.3.0
+file=Pipkin_Setup_v0.3.0.exe
+sha256=9ec0dbf90d9f54fc4af74aae35136012ec0fe01ee970b03ef90d260d77268567
+Knows which spells hit all enemies, and which of those ask you to pick one first
+Sharpened Blade goes on blades, Potent Trap on traps
+Death cards are no longer mistaken for ones you can't cast
+Every school keeps its own spells, and Auto switches when you change wizard
+Updates itself, and can send new cards to your GitHub
