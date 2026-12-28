@@ -1,7 +1,4 @@
-version=0.15.0
-file=Pipkin_Setup_v0.15.0.exe
-sha256=efc42f49f3f2cf3be4ccd222bc6df7844aced0c254a1a989167e610e37609a16
-Pipkin notices when you're stunned and lose a round, and tells it apart from a fizzle
-It sees criticals for each enemy, so also when one gets a critical and the other doesn't
-Criticals, stuns and fizzles are in the history, on the Farm page and in the stats for each monster
-The kill calculation counts every enemy's critical by itself
+version=0.15.1
+file=Pipkin_Setup_v0.15.1.exe
+sha256=a4941ca7f9573cb4e6718091255f85de9f87b8d920da68f4f1d17590cc642777
+The phone page can show criticals, stuns and fizzles, and pick a farming spot (needs web app 1.6.0)

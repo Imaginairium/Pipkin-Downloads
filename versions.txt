@@ -1,3 +1,6 @@
+# 0.15.1|2026-12-28
+The phone page can show criticals, stuns and fizzles, and pick a farming spot (needs web app 1.6.0)
+
 # 0.15.0|2026-12-28
 Pipkin notices when you're stunned and lose a round, and tells it apart from a fizzle
 It sees criticals for each enemy, so also when one gets a critical and the other doesn't
