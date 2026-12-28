@@ -1,7 +1,4 @@
-version=0.7.1
-file=Pipkin_Setup_v0.7.1.exe
-sha256=f9088fc58090705f51635bdd6f74bf0c8177693676636f2ebbdf7e9fff53d870
-A sharper look on every page
-New Wizard page: Pipkin reads your real max health and mana and your other stats from your character page (C)
-While farming it looks at that page every 15 minutes to keep health, mana and gold right, and tells you when your gold is full
-Potions now go by your real max health
+version=0.7.2
+file=Pipkin_Setup_v0.7.2.exe
+sha256=5d9ef681bda8ab4211c11a990c8662160e58bd3c6b85f7b503ba096d22443653
+The Wizard page's stats now show in the web app too, with a button to read them again from your phone
