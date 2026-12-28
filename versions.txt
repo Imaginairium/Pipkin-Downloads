@@ -1,3 +1,7 @@
+# 0.12.0|2026-12-28
+Reads the enemy's name in battle, so you don't have to say which monster you're farming. A name counts once it came up in two battles
+If you typed a monster under Training, that one still counts. Empty it to go by what Pipkin reads
+
 # 0.11.0|2026-12-28
 The GitHub page is now inside Pipkin: what every version brought, and links to the page, the installer and the phone guide
 Drops are read much better: gold amounts, jewels, treasure cards and long names, also on yellow ground

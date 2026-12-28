@@ -1,15 +1,5 @@
-version=0.11.0
-file=Pipkin_Setup_v0.11.0.exe
-sha256=50e9f8852b20e451b99c23748c783c8c84b84e3fefe3a17a6494f300217ef61c
-The GitHub page is now inside Pipkin: what every version brought, and links to the page, the installer and the phone guide
-Drops are read much better: gold amounts, jewels, treasure cards and long names, also on yellow ground
-Stats for each monster you farm: battles, gold, and how often it drops each thing
-Set a goal under Limits, such as 20 Mist Wood, and Pipkin stops when the run has it
-A chart of how fast your runs went, and times beside what just happened
-Training shows how many drop pictures are waiting for you to check
-New under Limits: Go home when a run ends. Pipkin sets a marker and goes home when you stop, and the next run starts by teleporting back
-In dark places, a card is no longer taken for a new one or missed
-An unknown card no longer stops it from working out which spell ends the battle
-With Buy more potions on, it no longer waits about 7 seconds after every battle
-The quick look at your character page takes what it can read, and says what it couldn't
-Rounded corners on Windows 11
+version=0.12.0
+file=Pipkin_Setup_v0.12.0.exe
+sha256=e39140b239f9ccba0be32d23e551a4d1e318bbc0655b14ab931ce94b197b74c2
+Reads the enemy's name in battle, so you don't have to say which monster you're farming. A name counts once it came up in two battles
+If you typed a monster under Training, that one still counts. Empty it to go by what Pipkin reads
