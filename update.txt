@@ -1,10 +1,8 @@
-version=0.17.0
-file=Pipkin_Setup_v0.17.0.exe
-sha256=b5a71188bab00ee47e46ca6852b9c935bddc99f08b469586cea0ac1ba093526c
-Choose your own keys under Settings > Keys: the start and stop key, and every key Pipkin presses in Wizard101
-It warns you when the same key is used twice
-Buttons on the Farm page to buy potions or go home right now
-Farming spots can be in another world (preview): record the way to your World Gate once, and Pipkin picks the world on the Spiral Map
-Restart your PC from your phone (preview): Pipkin opens Wizard101, signs in, plays the wizard you chose and farms on. Set it up under Settings > Restarting (needs web app 1.9.0)
-Your password is only kept if you save it there, in Windows Credential Manager on your PC, and only typed into Wizard101's own launcher
-The previews haven't been tried with the real game yet, so be there the first time
+version=0.17.1
+file=Pipkin_Setup_v0.17.1.exe
+sha256=d330ae76218fee8ff30ee8ff860898b10d3a839cd8bcf88b9e4323ac0d85788b
+Potion trips: Wizard101 asks a question after the Aegon Statz link, and Pipkin didn't know that. Press Buy potions on the Farm page once and answer it yourself. From then on Pipkin answers that exact question, and nothing else it might be asked
+Until that has worked once, it doesn't leave for potions by itself
+From your phone: how it finds battles, wisps, and the farming spot with its world. It also says what you can do when Pipkin stops, and can open Wizard101 and farm on
+A drop that was misread once isn't learned as a new name any more
+Battles: it tries the place where it last hit an enemy first, puts back the right card, and doesn't take other things on screen for the Flee button

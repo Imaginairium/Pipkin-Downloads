@@ -1,3 +1,10 @@
+# 0.17.1|2026-12-29
+Potion trips: Wizard101 asks a question after the Aegon Statz link, and Pipkin didn't know that. Press Buy potions on the Farm page once and answer it yourself. From then on Pipkin answers that exact question, and nothing else it might be asked
+Until that has worked once, it doesn't leave for potions by itself
+From your phone: how it finds battles, wisps, and the farming spot with its world. It also says what you can do when Pipkin stops, and can open Wizard101 and farm on
+A drop that was misread once isn't learned as a new name any more
+Battles: it tries the place where it last hit an enemy first, puts back the right card, and doesn't take other things on screen for the Flee button
+
 # 0.17.0|2026-12-28
 Choose your own keys under Settings > Keys: the start and stop key, and every key Pipkin presses in Wizard101
 It warns you when the same key is used twice
