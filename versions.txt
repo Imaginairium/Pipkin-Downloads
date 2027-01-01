@@ -1,3 +1,8 @@
+# 0.18.1|2027-01-01
+Auras, bubbles, dispels and mass traps are no longer taken for attacks or blades: 145 cards corrected, such as Amplify, Wyldfire and Vaporize
+Spears like Mythspear pierce resistance, so they no longer count as extra damage
+32 more spells to pick under Add spells, for every school but Myth and Death
+
 # 0.18.0|2027-01-01
 New pages for finding battles, limits, farming spots, restarting, adding spells and stats, and a first-time setup under Settings
 Spells checked against the game's own cards: 50 missing ones added, and corrections to which ones hit all enemies, such as Orthrus

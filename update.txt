@@ -1,17 +1,6 @@
-version=0.18.0
-file=Pipkin_Setup_v0.18.0.exe
-sha256=2f42de76414653670ffd47e8e7d4ad40de01d2d162e02faac63cec9eda03f441
-New pages for finding battles, limits, farming spots, restarting, adding spells and stats, and a first-time setup under Settings
-Spells checked against the game's own cards: 50 missing ones added, and corrections to which ones hit all enemies, such as Orthrus
-A spell that twice in a row can't get a target is left out for the rest of the run, instead of losing every turn to it
-Wisps: sparks are no longer taken for wisps, and it leaves wisps alone after two trips where it may not have got back to the same place
-When Wizard101 closes or logs out, Pipkin stops and tells you, instead of waiting without a word
-After a restart: it waits out launcher updates and maintenance, and never uses another wizard's marker, even one of the same school
-From your phone: turn the PC off once this run ends (needs web app 2.0.0)
-When something covers Wizard101 and nobody has touched the PC for 3 minutes, Pipkin brings the game back to the front. Switch that off in Settings, under Bring the game back
-Potion trips try again after a lost click or a failed trip, slow loading screens no longer make it forget your marker, and Wizard101's question is only answered when every bit of it is the same
-Holding a spot finds its way back when enemies pull you in on the way, and pacing no longer creeps forward
-Small errors spread over a night no longer end a run
-Faster turns: it no longer waits longer than the cards need, and it reads your mana once after a battle instead of twice
-Time when Wizard101 isn't in front no longer counts as battle time in your statistics
-The log says how long it waited for enemies between battles
+version=0.18.1
+file=Pipkin_Setup_v0.18.1.exe
+sha256=ef22c45fb3316572f7ee95f8a0b24068a354d5f5c3c2cc8199268b78fd25dc5f
+Auras, bubbles, dispels and mass traps are no longer taken for attacks or blades: 145 cards corrected, such as Amplify, Wyldfire and Vaporize
+Spears like Mythspear pierce resistance, so they no longer count as extra damage
+32 more spells to pick under Add spells, for every school but Myth and Death
