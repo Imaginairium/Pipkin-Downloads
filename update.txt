@@ -1,8 +1,17 @@
-version=0.17.1
-file=Pipkin_Setup_v0.17.1.exe
-sha256=d330ae76218fee8ff30ee8ff860898b10d3a839cd8bcf88b9e4323ac0d85788b
-Potion trips: Wizard101 asks a question after the Aegon Statz link, and Pipkin didn't know that. Press Buy potions on the Farm page once and answer it yourself. From then on Pipkin answers that exact question, and nothing else it might be asked
-Until that has worked once, it doesn't leave for potions by itself
-From your phone: how it finds battles, wisps, and the farming spot with its world. It also says what you can do when Pipkin stops, and can open Wizard101 and farm on
-A drop that was misread once isn't learned as a new name any more
-Battles: it tries the place where it last hit an enemy first, puts back the right card, and doesn't take other things on screen for the Flee button
+version=0.18.0
+file=Pipkin_Setup_v0.18.0.exe
+sha256=2f42de76414653670ffd47e8e7d4ad40de01d2d162e02faac63cec9eda03f441
+New pages for finding battles, limits, farming spots, restarting, adding spells and stats, and a first-time setup under Settings
+Spells checked against the game's own cards: 50 missing ones added, and corrections to which ones hit all enemies, such as Orthrus
+A spell that twice in a row can't get a target is left out for the rest of the run, instead of losing every turn to it
+Wisps: sparks are no longer taken for wisps, and it leaves wisps alone after two trips where it may not have got back to the same place
+When Wizard101 closes or logs out, Pipkin stops and tells you, instead of waiting without a word
+After a restart: it waits out launcher updates and maintenance, and never uses another wizard's marker, even one of the same school
+From your phone: turn the PC off once this run ends (needs web app 2.0.0)
+When something covers Wizard101 and nobody has touched the PC for 3 minutes, Pipkin brings the game back to the front. Switch that off in Settings, under Bring the game back
+Potion trips try again after a lost click or a failed trip, slow loading screens no longer make it forget your marker, and Wizard101's question is only answered when every bit of it is the same
+Holding a spot finds its way back when enemies pull you in on the way, and pacing no longer creeps forward
+Small errors spread over a night no longer end a run
+Faster turns: it no longer waits longer than the cards need, and it reads your mana once after a battle instead of twice
+Time when Wizard101 isn't in front no longer counts as battle time in your statistics
+The log says how long it waited for enemies between battles
