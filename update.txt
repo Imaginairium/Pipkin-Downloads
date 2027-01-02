@@ -1,6 +1,6 @@
-version=0.18.1
-file=Pipkin_Setup_v0.18.1.exe
-sha256=ef22c45fb3316572f7ee95f8a0b24068a354d5f5c3c2cc8199268b78fd25dc5f
-Auras, bubbles, dispels and mass traps are no longer taken for attacks or blades: 145 cards corrected, such as Amplify, Wyldfire and Vaporize
-Spears like Mythspear pierce resistance, so they no longer count as extra damage
-32 more spells to pick under Add spells, for every school but Myth and Death
+version=0.19.0
+file=Pipkin_Setup_v0.19.0.exe
+sha256=51f0f2c6a783cefd6df706ed0b7321f9ba48b4985fd1ea1c52afc31f8913d5b7
+New switch under Settings > Restarting, off until you turn it on: if Wizard101 closes or logs out while farming, Pipkin opens it again, signs in, picks your wizard and farms on, at most three times an hour
+Your phone has the switch to open Wizard101 again if it closes, and tells you once Pipkin is farming again (needs web app 2.1.0)
+Plain blades count as 35% when Pipkin can't read their number, which is what they add in the game

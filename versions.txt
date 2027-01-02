@@ -1,3 +1,8 @@
+# 0.19.0|2027-01-02
+New switch under Settings > Restarting, off until you turn it on: if Wizard101 closes or logs out while farming, Pipkin opens it again, signs in, picks your wizard and farms on, at most three times an hour
+Your phone has the switch to open Wizard101 again if it closes, and tells you once Pipkin is farming again (needs web app 2.1.0)
+Plain blades count as 35% when Pipkin can't read their number, which is what they add in the game
+
 # 0.18.1|2027-01-01
 Auras, bubbles, dispels and mass traps are no longer taken for attacks or blades: 145 cards corrected, such as Amplify, Wyldfire and Vaporize
 Spears like Mythspear pierce resistance, so they no longer count as extra damage
